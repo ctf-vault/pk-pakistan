@@ -1,4 +1,217 @@
 {
-  "competitions": [],
+  "competitions": [
+    {
+      "editions": [
+        {
+          "divisions": [],
+          "name": "AirOverflow 2024",
+          "path": "competitions/airoverflow/2024",
+          "rounds": [
+            {
+              "challenges": [
+                {
+                  "category": "crypto",
+                  "id": "airoverflow-2024-main-crypto-001",
+                  "name": "Impurity",
+                  "path": "competitions/airoverflow/2024/rounds/main/crypto/001-impurity",
+                  "slug": "001-impurity"
+                },
+                {
+                  "category": "crypto",
+                  "id": "airoverflow-2024-main-crypto-002",
+                  "name": "easyrsa",
+                  "path": "competitions/airoverflow/2024/rounds/main/crypto/002-easyrsa",
+                  "slug": "002-easyrsa"
+                },
+                {
+                  "category": "crypto",
+                  "id": "airoverflow-2024-main-crypto-003",
+                  "name": "leakeD",
+                  "path": "competitions/airoverflow/2024/rounds/main/crypto/003-leaked",
+                  "slug": "003-leaked"
+                },
+                {
+                  "category": "forensics",
+                  "id": "airoverflow-2024-main-forensics-001",
+                  "name": "Blurry",
+                  "path": "competitions/airoverflow/2024/rounds/main/forensics/001-blurry",
+                  "slug": "001-blurry"
+                },
+                {
+                  "category": "forensics",
+                  "id": "airoverflow-2024-main-forensics-002",
+                  "name": "Broke",
+                  "path": "competitions/airoverflow/2024/rounds/main/forensics/002-broke",
+                  "slug": "002-broke"
+                },
+                {
+                  "category": "forensics",
+                  "id": "airoverflow-2024-main-forensics-003",
+                  "name": "Cut",
+                  "path": "competitions/airoverflow/2024/rounds/main/forensics/003-cut",
+                  "slug": "003-cut"
+                },
+                {
+                  "category": "forensics",
+                  "id": "airoverflow-2024-main-forensics-004",
+                  "name": "Doc",
+                  "path": "competitions/airoverflow/2024/rounds/main/forensics/004-doc",
+                  "slug": "004-doc"
+                },
+                {
+                  "category": "forensics",
+                  "id": "airoverflow-2024-main-forensics-005",
+                  "name": "camouflaged",
+                  "path": "competitions/airoverflow/2024/rounds/main/forensics/005-camouflaged",
+                  "slug": "005-camouflaged"
+                },
+                {
+                  "category": "forensics",
+                  "id": "airoverflow-2024-main-forensics-006",
+                  "name": "whoami",
+                  "path": "competitions/airoverflow/2024/rounds/main/forensics/006-whoami",
+                  "slug": "006-whoami"
+                },
+                {
+                  "category": "misc",
+                  "id": "airoverflow-2024-main-misc-001",
+                  "name": "Ba_Sing_Se",
+                  "path": "competitions/airoverflow/2024/rounds/main/misc/001-ba-sing-se",
+                  "slug": "001-ba-sing-se"
+                },
+                {
+                  "category": "misc",
+                  "id": "airoverflow-2024-main-misc-002",
+                  "name": "DancingSquares",
+                  "path": "competitions/airoverflow/2024/rounds/main/misc/002-dancingsquares",
+                  "slug": "002-dancingsquares"
+                },
+                {
+                  "category": "misc",
+                  "id": "airoverflow-2024-main-misc-003",
+                  "name": "shush",
+                  "path": "competitions/airoverflow/2024/rounds/main/misc/003-shush",
+                  "slug": "003-shush"
+                },
+                {
+                  "category": "pwn",
+                  "id": "airoverflow-2024-main-pwn-001",
+                  "name": "Birdy101",
+                  "path": "competitions/airoverflow/2024/rounds/main/pwn/001-birdy101",
+                  "slug": "001-birdy101"
+                },
+                {
+                  "category": "pwn",
+                  "id": "airoverflow-2024-main-pwn-002",
+                  "name": "Panel",
+                  "path": "competitions/airoverflow/2024/rounds/main/pwn/002-panel",
+                  "slug": "002-panel"
+                },
+                {
+                  "category": "pwn",
+                  "id": "airoverflow-2024-main-pwn-003",
+                  "name": "Popeye",
+                  "path": "competitions/airoverflow/2024/rounds/main/pwn/003-popeye",
+                  "slug": "003-popeye"
+                },
+                {
+                  "category": "pwn",
+                  "id": "airoverflow-2024-main-pwn-004",
+                  "name": "babysbx",
+                  "path": "competitions/airoverflow/2024/rounds/main/pwn/004-babysbx",
+                  "slug": "004-babysbx"
+                },
+                {
+                  "category": "pwn",
+                  "id": "airoverflow-2024-main-pwn-005",
+                  "name": "naughty",
+                  "path": "competitions/airoverflow/2024/rounds/main/pwn/005-naughty",
+                  "slug": "005-naughty"
+                },
+                {
+                  "category": "pwn",
+                  "id": "airoverflow-2024-main-pwn-006",
+                  "name": "rop101",
+                  "path": "competitions/airoverflow/2024/rounds/main/pwn/006-rop101",
+                  "slug": "006-rop101"
+                },
+                {
+                  "category": "pwn",
+                  "id": "airoverflow-2024-main-pwn-007",
+                  "name": "yip_yip",
+                  "path": "competitions/airoverflow/2024/rounds/main/pwn/007-yip-yip",
+                  "slug": "007-yip-yip"
+                },
+                {
+                  "category": "rev",
+                  "id": "airoverflow-2024-main-rev-001",
+                  "name": "Copperware",
+                  "path": "competitions/airoverflow/2024/rounds/main/rev/001-copperware",
+                  "slug": "001-copperware"
+                },
+                {
+                  "category": "rev",
+                  "id": "airoverflow-2024-main-rev-002",
+                  "name": "Delirium",
+                  "path": "competitions/airoverflow/2024/rounds/main/rev/002-delirium",
+                  "slug": "002-delirium"
+                },
+                {
+                  "category": "rev",
+                  "id": "airoverflow-2024-main-rev-003",
+                  "name": "Illusion",
+                  "path": "competitions/airoverflow/2024/rounds/main/rev/003-illusion",
+                  "slug": "003-illusion"
+                },
+                {
+                  "category": "rev",
+                  "id": "airoverflow-2024-main-rev-004",
+                  "name": "Keygen",
+                  "path": "competitions/airoverflow/2024/rounds/main/rev/004-keygen",
+                  "slug": "004-keygen"
+                },
+                {
+                  "category": "rev",
+                  "id": "airoverflow-2024-main-rev-005",
+                  "name": "babyrev",
+                  "path": "competitions/airoverflow/2024/rounds/main/rev/005-babyrev",
+                  "slug": "005-babyrev"
+                },
+                {
+                  "category": "rev",
+                  "id": "airoverflow-2024-main-rev-006",
+                  "name": "compressed",
+                  "path": "competitions/airoverflow/2024/rounds/main/rev/006-compressed",
+                  "slug": "006-compressed"
+                },
+                {
+                  "category": "web",
+                  "id": "airoverflow-2024-main-web-001",
+                  "name": "Katana",
+                  "path": "competitions/airoverflow/2024/rounds/main/web/001-katana",
+                  "slug": "001-katana"
+                },
+                {
+                  "category": "web",
+                  "id": "airoverflow-2024-main-web-002",
+                  "name": "Little_Nightmare",
+                  "path": "competitions/airoverflow/2024/rounds/main/web/002-little-nightmare",
+                  "slug": "002-little-nightmare"
+                }
+              ],
+              "division_id": null,
+              "id": "main",
+              "name": "Main",
+              "path": "competitions/airoverflow/2024/rounds/main"
+            }
+          ],
+          "year": 2024
+        }
+      ],
+      "id": "airoverflow",
+      "name": "AirOverflow",
+      "path": "competitions/airoverflow"
+    }
+  ],
   "schema_version": "1.0"
 }
